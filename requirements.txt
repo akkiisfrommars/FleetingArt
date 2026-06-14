@@ -1,0 +1,5 @@
+# No external dependencies required for this project.
+# If you were to add more complex NLP or image generation integration,
+# you would list them here, e.g.:
+# openai
+# Pillow
